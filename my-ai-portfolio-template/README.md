@@ -1,15 +1,15 @@
 # My AI Portfolio
 
-**Name:** 
-**Course:** Generative AI 
-**Batch / Year:** 
+**Name: KABILAN SREENIVAS V
+**Course:** MECHANILCAL ENGINEERING
+**Batch / Year:** 2024-2028/3RD YEAR
 
 ## About me
-Write 2 to 3 lines about yourself.
+I am Kabilan Sreenivas V .I am a Mechanical Engineering student with an interest in technology, AI and problem-solving. I am passionate about learning new skills and developing innovative projects to improve my knowledge and career.
 
 ## Skills I learned
-- 
-- 
+- AutoCAD
+-SolidWorks , Basic Python, ANSYS 
 
 ## My work
 | Day | Folder | What is inside |
