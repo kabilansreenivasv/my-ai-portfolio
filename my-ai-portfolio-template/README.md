@@ -1,7 +1,7 @@
 # My AI Portfolio
 
 **Name: KABILAN SREENIVAS V
-**Course:** MECHANILCAL ENGINEERING
+**Course:** MECHANICAL ENGINEERING
 **Batch / Year:** 2024-2028/3RD YEAR
 
 ## About me
